@@ -16,6 +16,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: Zune2004/archtour@v0
+      - uses: Zune2004/archtour@v0.7.0
         with:
           mode: check
