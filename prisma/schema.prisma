@@ -6,6 +6,7 @@ model User {
   name      String
   posts     Post[]
   sessions  Session[]
+  note String?
 }
 
 model Session {
